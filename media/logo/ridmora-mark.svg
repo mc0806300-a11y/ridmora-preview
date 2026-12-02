@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" role="img" aria-label="RIDMORA mark">
+  <g fill="#C9A96A">
+    <path d="M120 14 L125 40 L142 28 L125 44 L150 50 L125 56 L142 72 L125 60 L120 86 L115 60 L98 72 L115 56 L90 50 L115 44 L98 28 L115 40 Z"/>
+  </g>
+  <path d="M18 178 L58 122 L82 142 L120 82 L158 142 L180 126 L222 178 Z" fill="#EDE8DF"/>
+  <path d="M120 82 L158 142 L180 126 L222 178 L120 178 Z" fill="#CFC8BB"/>
+  <path d="M120 82 L136 108 L120 116 Z" fill="#FFFFFF"/>
+</svg>

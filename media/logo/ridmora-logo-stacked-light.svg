@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" role="img" aria-label="RIDMORA — The Spirit of the Himalayas">
+  <g fill="#C9A96A">
+    <path d="M450 36 L456 64 L470 52 L456 70 L484 76 L456 82 L470 100 L456 88 L450 116 L444 88 L430 100 L444 82 L416 76 L444 70 L430 52 L444 64 Z"/>
+  </g>
+  <g>
+    <path d="M90 300 L180 225 L240 258 L305 150 L372 215 L450 102 L528 215 L595 160 L660 210 L720 222 L810 300 Z" fill="#EDE8DF"/>
+    <path d="M450 102 L528 215 L595 160 L660 210 L720 222 L810 300 L450 300 Z" fill="#CFC8BB"/>
+    <path d="M305 150 L322 172 L305 180 Z" fill="#FFFFFF"/>
+    <path d="M450 102 L470 130 L448 140 Z" fill="#FFFFFF"/>
+    <path d="M595 160 L612 182 L596 190 Z" fill="#FFFFFF"/>
+  </g>
+  <text x="450" y="372" text-anchor="middle" font-family="Cormorant Garamond, 'EB Garamond', Georgia, serif" font-size="92" font-weight="400" letter-spacing="10" fill="#EDE8DF">RIDMORA</text>
+  <text x="450" y="414" text-anchor="middle" font-family="Inter, 'Segoe UI', sans-serif" font-size="17" letter-spacing="7" fill="#CFC8BB">THE SPIRIT OF THE HIMALAYAS.</text>
+</svg>

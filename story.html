@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Story — RIDMORA</title>
+<meta name="description" content="Four beats of the pilgrimage: the foot of the mountain, the snowline, the five treasuries, the return.">
+<meta name="theme-color" content="#0E0D0B">
+<link rel="icon" type="image/png" href="media/logo/favicon-original.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="preload" as="image" href="media/t03-story-foot.png">
+
+<script>
+  (function () {
+    var snap = /[?&]snap=1(&|$)/.test(location.search);
+    if (snap) {
+      document.documentElement.classList.add('force-show', 'snap-mode');
+      document.addEventListener('DOMContentLoaded', function () {
+        document.body.classList.add('is-loaded');
+      });
+      return;
+    }
+    document.documentElement.classList.add('js');
+    setTimeout(function () {
+      document.documentElement.classList.add('force-show');
+      document.body.classList.add('is-loaded');
+    }, 900);
+  })();
+</script>
+</head>
+<body>
+
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__mark">RIDMORA</div>
+</div>
+
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<!-- ── Header ─────────────────────────────────────────────── -->
+<header class="header" id="header">
+  <div class="header__inner">
+        <a href="index.html" class="wordmark" aria-label="RIDMORA home"><img src="media/logo/ridmora-logo-header-dark.png" alt="RIDMORA" width="340" height="100" class="wordmark__img"></a>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="collections.html" data-i18n="nav.shop">Shop</a>
+      <a href="story.html" class="is-active" aria-current="page" data-i18n="nav.story">Story</a>
+      <a href="about.html" data-i18n="nav.about">About</a>
+    </nav>
+
+    <div class="header__actions">
+      <div class="lang-switch" role="group" aria-label="Language" data-i18n-attr="aria-label:lang.label">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <span class="lang-switch__sep" aria-hidden="true">/</span>
+        <button type="button" data-lang="zh" aria-pressed="false">中文</button>
+      </div>
+
+      <button class="icon-btn menu-toggle" id="menuToggle" type="button"
+              aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav"
+              data-i18n-attr="aria-label:menu.open">
+        <span></span><span></span>
+      </button>
+
+      <button class="icon-btn sound-toggle" id="soundToggle" type="button"
+              aria-pressed="false" aria-label="Toggle ambient sound" title="Ambient sound"
+              data-i18n-attr="aria-label:sound.label;title:sound.label">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="ico ico--wave">
+          <path d="M3 12h2.2l1.6-3.4 2.1 8 2-12 2.2 16 2-13.4L17 12h4" fill="none"
+                stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="sound-toggle__off" aria-hidden="true"></span>
+      </button>
+
+      <button class="icon-btn cart-toggle" id="cartToggle" type="button"
+              aria-label="Open cart" aria-expanded="false" aria-controls="cartDrawer"
+              data-i18n-attr="aria-label:cart.label">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 8.5h12l-1.1 11.2a1.4 1.4 0 0 1-1.4 1.3H8.5a1.4 1.4 0 0 1-1.4-1.3Z" fill="none"
+                stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/>
+          <path d="M9.2 8.5V7a2.8 2.8 0 0 1 5.6 0v1.5" fill="none"
+                stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/>
+        </svg>
+        <span class="cart-count" id="cartCount" hidden>0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ── Chapter rail ──────────────────────────────────────── -->
+<aside class="chapters" id="chapters" aria-label="Chapters">
+  <span class="chapters__item is-on" data-ch="0"><i aria-hidden="true"></i><span class="chapters__no">01</span> <span data-i18n="story.ch.foot">Foot</span></span>
+  <span class="chapters__item" data-ch="1"><i aria-hidden="true"></i><span class="chapters__no">02</span> <span data-i18n="story.ch.snowline">Snowline</span></span>
+  <span class="chapters__item" data-ch="2"><i aria-hidden="true"></i><span class="chapters__no">03</span> <span data-i18n="story.ch.treasuries">Treasuries</span></span>
+  <span class="chapters__item" data-ch="3"><i aria-hidden="true"></i><span class="chapters__no">04</span> <span data-i18n="story.ch.return">Return</span></span>
+</aside>
+
+<main id="main">
+
+  <div class="beats" id="beats">
+
+    <!-- 01 · The Foot -->
+    <section class="beat" id="foot" data-ch="0" aria-labelledby="footTitle">
+      <div class="beat__bg" data-beat-bg>
+        <img src="media/t03-story-foot.png" alt="The foot of Kangchenjunga at first light" fetchpriority="high">
+      </div>
+      <div class="beat__scrim" aria-hidden="true"></div>
+      <div class="beat__inner">
+        <p class="beat__label"><span class="no">01</span> <span data-i18n="story.b1.label">The Foot</span></p>
+        <h1 class="beat__title" id="footTitle"><span data-i18n="story.b1.title">The Foot of the Mountain</span><span class="beat__meta"><span class="beat__cn">山脚</span><span class="beat__sa">गिरिपाद · Giripāda</span></span></h1>
+        <p class="beat__text" data-i18n="story.b1.text">We begin where the road ends, at the foot of a mountain too large to be seen whole. Everything we carry must earn its place.</p>
+      </div>
+    </section>
+
+    <!-- 02 · The Snowline -->
+    <section class="beat" id="snowline" data-ch="1" aria-labelledby="snowTitle">
+      <div class="beat__bg" data-beat-bg>
+        <img src="media/t03-story-snowline.png" alt="The snowline, where the air thins" loading="lazy">
+      </div>
+      <div class="beat__scrim" aria-hidden="true"></div>
+      <div class="beat__inner">
+        <p class="beat__label"><span class="no">02</span> <span data-i18n="story.b2.label">The Snowline</span></p>
+        <h2 class="beat__title" id="snowTitle"><span data-i18n="story.b2.title">The Snowline</span><span class="beat__meta"><span class="beat__cn">雪线</span><span class="beat__sa">हिमरेखा · Himarekhā</span></span></h2>
+        <p class="beat__text" data-i18n="story.b2.text">Above the trees, the air thins and the noise falls away. Here, the mountain stops being a view and becomes a presence.</p>
+      </div>
+    </section>
+
+    <!-- 03 · The Five Treasuries -->
+    <section class="beat" id="treasuries" data-ch="2" aria-labelledby="treasTitle">
+      <div class="beat__bg" data-beat-bg>
+        <img src="media/t03-story-treasuries.png" alt="The five treasuries held in snow light" loading="lazy">
+      </div>
+      <div class="beat__scrim" aria-hidden="true"></div>
+      <div class="beat__inner">
+        <p class="beat__label"><span class="no">03</span> <span data-i18n="story.b3.label">The Five Treasuries</span></p>
+        <h2 class="beat__title" id="treasTitle"><span data-i18n="story.b3.title">The Five Treasuries</span><span class="beat__meta"><span class="beat__cn">五宝库</span><span class="beat__sa">पञ्चनिधि · Pañcanidhi</span></span></h2>
+        <p class="beat__text" data-i18n="story.b3.text">Five summits. Five elements. Five treasures the mountain has guarded for centuries — earth, water, fire, wind, and space — each one a colour, a weight, a way of returning.</p>
+
+        <nav class="beat__marks" aria-label="The five elements">
+          <a href="collections.html?element=earth"><b>I</b> <span data-i18n="el.earth">Earth</span></a>
+          <a href="collections.html?element=water"><b>II</b> <span data-i18n="el.water">Water</span></a>
+          <a href="collections.html?element=fire"><b>III</b> <span data-i18n="el.fire">Fire</span></a>
+          <a href="collections.html?element=wind"><b>IV</b> <span data-i18n="el.wind">Wind</span></a>
+          <a href="collections.html?element=space"><b>V</b> <span data-i18n="el.space">Space</span></a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- 04 · The Return -->
+    <section class="beat" id="return" data-ch="3" aria-labelledby="returnTitle">
+      <div class="beat__bg" data-beat-bg>
+        <img src="media/t03-story-return.png" alt="The return, lighter than the arrival" loading="lazy">
+      </div>
+      <div class="beat__scrim" aria-hidden="true"></div>
+      <div class="beat__inner">
+        <p class="beat__label"><span class="no">04</span> <span data-i18n="story.b4.label">The Return</span></p>
+        <h2 class="beat__title" id="returnTitle"><span data-i18n="story.b4.title">The Return</span><span class="beat__meta"><span class="beat__cn">归来</span><span class="beat__sa">प्रत्यागमन · Pratyāgamana</span></span></h2>
+        <p class="beat__text" data-i18n="story.b4.text">No one returns from the mountain unchanged, and no one returns with the mountain. We come back lighter, quieter, carrying only what the walk taught us to keep.</p>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ── Closing ──────────────────────────────────────────── -->
+  <section class="story-end">
+    <div class="story-end__glow" aria-hidden="true"></div>
+    <p class="story-end__quote" data-reveal data-i18n="story.end.quote">The summit is not the destination. The return is.</p>
+    <p class="story-end__meta" data-reveal data-i18n="story.end.meta">Kangchenjunga · 8,586 m · Five Treasuries of the Great Snow</p>
+    <p class="story-end__note" data-reveal data-i18n="story.end.note">हिमरेखा (Himarekhā) and पञ्चनिधि (Pañcanidhi) are RIDMORA’s own renderings from standard Sanskrit roots — not traditional place names.</p>
+    <div class="story-end__actions">
+      <a class="btn btn--solid" href="collections.html" data-reveal style="width:auto">
+        <span data-i18n="common.findYourCalling">Find your calling</span>
+      </a>
+      <a class="btn btn--ghost" href="index.html" data-reveal>
+        <span data-i18n="story.end.home">Return home</span>
+        <i aria-hidden="true"></i>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ── Footer ─────────────────────────────────────────────── -->
+<footer class="footer">
+  <div class="footer__inner">
+
+    <div class="footer__brand">
+            <img src="media/logo/ridmora-logo-dark-transparent.png" alt="RIDMORA" width="1536" height="1024" class="footer__logo">
+      <p class="footer__tag" data-i18n="footer.tag">Carry the mountain, lightly.</p>
+    </div>
+
+    <nav class="footer__nav" aria-label="Footer">
+      <div>
+        <p class="footer__head" data-i18n="footer.shop">Shop</p>
+        <a href="collections.html" data-i18n="common.allPieces">All pieces</a>
+        <a href="collections.html?element=earth">Earth · पृथ्वी</a>
+        <a href="collections.html?element=water">Water · जल</a>
+        <a href="collections.html?element=fire">Fire · अग्नि</a>
+        <a href="collections.html?element=wind">Wind · वायु</a>
+        <a href="collections.html?element=space">Space · आकाश</a>
+      </div>
+      <div>
+        <p class="footer__head" data-i18n="footer.house">House</p>
+        <a href="story.html" data-i18n="nav.story">Story</a>
+        <a href="about.html" data-i18n="nav.about">About</a>
+        <a href="about.html#materials" data-i18n="footer.materials">Materials</a>
+        <a href="about.html#contact" data-i18n="footer.contact">Contact</a>
+      </div>
+      <div>
+        <p class="footer__head" data-i18n="footer.care">Care</p>
+        <a href="about.html#shipping" data-i18n="footer.shipping">Shipping</a>
+        <a href="about.html#returns" data-i18n="footer.returns">Returns</a>
+        <a href="about.html#privacy" data-i18n="footer.privacy">Privacy</a>
+        <a href="about.html#terms" data-i18n="footer.terms">Terms</a>
+      </div>
+    </nav>
+
+    <div class="footer__letter">
+      <p class="footer__head" data-i18n="footer.letters">Letters from the mountain</p>
+      <p class="footer__note" data-i18n="footer.note">Occasional notes. No noise.</p>
+      <form class="letter-form" id="letterForm" novalidate>
+        <label class="sr-only" for="letterEmail" data-i18n="footer.emailLabel">Email address</label>
+        <input id="letterEmail" type="email" name="email" placeholder="Email address" autocomplete="email"
+               data-i18n-attr="placeholder:footer.emailPlaceholder" required>
+        <button type="submit" aria-label="Subscribe" data-i18n-attr="aria-label:footer.subscribe" data-i18n="footer.join">Join</button>
+      </form>
+      <p class="letter-form__msg" id="letterMsg" role="status" aria-live="polite"></p>
+    </div>
+
+  </div>
+
+  <div class="footer__base">
+    <span>© 2026 RIDMORA</span>
+    <span class="footer__five" data-i18n="footer.five">Earth · Water · Fire · Wind · Space</span>
+    <span data-i18n="footer.altitude">Kangchenjunga, 8,586 m</span>
+  </div>
+</footer>
+
+<!-- ── Mobile nav ─────────────────────────────────────────── -->
+<div class="mobile-nav" id="mobileNav" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Menu">
+  <nav class="mobile-nav__list">
+    <a href="collections.html" data-i18n="nav.shop">Shop</a>
+    <a href="story.html" data-i18n="nav.story">Story</a>
+    <a href="about.html" data-i18n="nav.about">About</a>
+  </nav>
+
+  <div class="lang-switch lang-switch--mobile" role="group" aria-label="Language" data-i18n-attr="aria-label:lang.label">
+    <button type="button" data-lang="en" aria-pressed="true">EN</button>
+    <span class="lang-switch__sep" aria-hidden="true">/</span>
+    <button type="button" data-lang="zh" aria-pressed="false">中文</button>
+  </div>
+
+  <p class="mobile-nav__foot">Kangchenjunga · 8,586 m</p>
+</div>
+
+<!-- ── Cart drawer ────────────────────────────────────────── -->
+<div class="scrim" id="scrim" hidden></div>
+
+<aside class="drawer" id="cartDrawer" aria-hidden="true" aria-label="Cart" role="dialog" aria-modal="true">
+  <div class="drawer__head">
+    <p class="drawer__title" data-i18n="cart.title">Cart</p>
+    <button class="icon-btn drawer__close" id="cartClose" type="button" aria-label="Close cart"
+      data-i18n-attr="aria-label:cart.close">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none"
+        stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <div class="drawer__body">
+    <p class="drawer__empty" data-i18n="cart.empty">Your cart is empty.</p>
+    <p class="drawer__empty-note" data-i18n="cart.emptyNote">Objects for the walk will appear here.</p>
+  </div>
+  <div class="drawer__foot">
+    <a class="btn btn--solid" href="collections.html" data-close-cart><span data-i18n="cart.continue">Continue shopping</span></a>
+  </div>
+</aside>
+
+<!-- ── Notice ─────────────────────────────────────────────── -->
+<div class="notice" id="notice">
+  <p data-i18n="notice.shipping">Complimentary worldwide shipping on orders over $150.</p>
+  <button type="button" class="notice__close" id="noticeClose" aria-label="Dismiss notice"
+    data-i18n-attr="aria-label:notice.dismiss">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none"
+      stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
+  </button>
+</div>
+
+<!-- ── Scripts ────────────────────────────────────────────── -->
+<script src="assets/vendor/gsap.min.js" defer></script>
+<script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="assets/vendor/lenis.min.js" defer></script>
+<script src="assets/js/i18n.js" defer></script>
+<script src="assets/js/site.js" defer></script>
+<script src="assets/js/story.js" defer></script>
+
+</body>
+</html>

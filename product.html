@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A piece — RIDMORA</title>
+<meta name="description" content="Read the materials on the piece: what it is made of, which element it belongs to, and what it is meant to remind you of.">
+<meta name="theme-color" content="#0E0D0B">
+<link rel="icon" type="image/png" href="media/logo/favicon-original.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="preload" as="image" href="media/t03-stone-water.png">
+
+<script>
+  (function () {
+    var snap = /[?&]snap=1(&|$)/.test(location.search);
+    if (snap) {
+      document.documentElement.classList.add('force-show', 'snap-mode');
+      document.addEventListener('DOMContentLoaded', function () {
+        document.body.classList.add('is-loaded');
+      });
+      return;
+    }
+    document.documentElement.classList.add('js');
+    setTimeout(function () {
+      document.documentElement.classList.add('force-show');
+      document.body.classList.add('is-loaded');
+    }, 900);
+  })();
+</script>
+</head>
+<body>
+
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__mark">RIDMORA</div>
+</div>
+
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<!-- ── Header ─────────────────────────────────────────────── -->
+<header class="header" id="header">
+  <div class="header__inner">
+        <a href="index.html" class="wordmark" aria-label="RIDMORA home"><img src="media/logo/ridmora-logo-header-dark.png" alt="RIDMORA" width="340" height="100" class="wordmark__img"></a>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="collections.html" class="is-active" data-i18n="nav.shop">Shop</a>
+      <a href="story.html" data-i18n="nav.story">Story</a>
+      <a href="about.html" data-i18n="nav.about">About</a>
+    </nav>
+
+    <div class="header__actions">
+      <div class="lang-switch" role="group" aria-label="Language" data-i18n-attr="aria-label:lang.label">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <span class="lang-switch__sep" aria-hidden="true">/</span>
+        <button type="button" data-lang="zh" aria-pressed="false">中文</button>
+      </div>
+
+      <button class="icon-btn menu-toggle" id="menuToggle" type="button"
+              aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav"
+              data-i18n-attr="aria-label:menu.open">
+        <span></span><span></span>
+      </button>
+
+      <button class="icon-btn sound-toggle" id="soundToggle" type="button"
+              aria-pressed="false" aria-label="Toggle ambient sound" title="Ambient sound"
+              data-i18n-attr="aria-label:sound.label;title:sound.label">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="ico ico--wave">
+          <path d="M3 12h2.2l1.6-3.4 2.1 8 2-12 2.2 16 2-13.4L17 12h4" fill="none"
+                stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="sound-toggle__off" aria-hidden="true"></span>
+      </button>
+
+      <button class="icon-btn cart-toggle" id="cartToggle" type="button"
+              aria-label="Open cart" aria-expanded="false" aria-controls="cartDrawer"
+              data-i18n-attr="aria-label:cart.label">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 8.5h12l-1.1 11.2a1.4 1.4 0 0 1-1.4 1.3H8.5a1.4 1.4 0 0 1-1.4-1.3Z" fill="none"
+                stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/>
+          <path d="M9.2 8.5V7a2.8 2.8 0 0 1 5.6 0v1.5" fill="none"
+                stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/>
+        </svg>
+        <span class="cart-count" id="cartCount" hidden>0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <div class="pdp">
+
+    <!-- ── Stage ──────────────────────────────────────────── -->
+    <div class="pdp__stage">
+      <div class="pdp__frame" id="pdpFrame">
+        <img id="pdpImg" src="media/t03-stone-water.png" alt="">
+        <!-- hotspots + bubble are injected by product.js -->
+      </div>
+      <p class="pdp__hint">
+        <span class="pulse" aria-hidden="true"></span>
+        <span data-i18n="product.hint">Tap a marker to read the material</span>
+      </p>
+    </div>
+
+    <!-- ── Info ───────────────────────────────────────────── -->
+    <div class="pdp__info">
+      <nav class="pdp__crumb" aria-label="Breadcrumb">
+        <a href="collections.html" data-i18n="nav.shop">Shop</a>
+        <span class="sep">/</span>
+        <a id="crumbEl" href="collections.html">Water</a>
+        <span class="sep">/</span>
+        <span id="crumbName">Snowline Pendant</span>
+      </nav>
+
+      <p class="pdp__el" id="pdpEl"><span class="dot" aria-hidden="true"></span>Water · 水</p>
+      <h1 class="pdp__title" id="pdpTitle">Snowline Pendant</h1>
+      <p class="pdp__price" id="pdpPrice">$210</p>
+
+      <p class="pdp__blurb" id="pdpBlurb"></p>
+      <p class="pdp__note" id="pdpNote" hidden></p>
+
+      <div class="pdp__buy">
+        <div class="pdp__buy-row">
+          <div class="qty">
+            <button type="button" id="qtyMinus" aria-label="Decrease quantity" data-i18n-attr="aria-label:product.qtyMinus">−</button>
+            <output id="qtyOut" aria-live="polite">1</output>
+            <button type="button" id="qtyPlus" aria-label="Increase quantity" data-i18n-attr="aria-label:product.qtyPlus">+</button>
+          </div>
+          <button class="btn btn--solid" type="button" id="addToCart">
+            <span id="addLabel" data-i18n="product.add">Add to cart</span>
+          </button>
+        </div>
+        <p class="pdp__buy-note" data-i18n="product.stubNote">Prototype — cart and checkout are stubbed</p>
+      </div>
+
+      <div class="mats" id="pdpMats" aria-label="Materials on this piece">
+        <p class="mats__head" data-i18n="product.matsHead">What it is made of</p>
+        <!-- rows injected -->
+      </div>
+
+      <div class="pdp__accordion">
+        <div class="acc">
+          <button class="acc__btn" type="button" aria-expanded="false" data-i18n="product.acc1">
+            Materials &amp; element <i aria-hidden="true"></i>
+          </button>
+          <div class="acc__panel">
+            <div data-i18n="product.acc1.body">
+              Every material above is listed with its element and its reading. A piece can carry
+              more than one element — that is the point of the notation, not a contradiction.
+              Stones are reminders, not charms: no material here is presented as a cure, a
+              treatment, or a promise of fortune.
+            </div>
+          </div>
+        </div>
+        <div class="acc">
+          <button class="acc__btn" type="button" aria-expanded="false" data-i18n="product.acc2">
+            Care <i aria-hidden="true"></i>
+          </button>
+          <div class="acc__panel">
+            <div data-i18n="product.acc2.body">
+              Wipe with a dry, soft cloth. Keep away from perfume, chlorine and prolonged water.
+              Store flat, away from direct sun — labradorite keeps its colour best when it is
+              turned to the light, not left in it.
+            </div>
+          </div>
+        </div>
+        <div class="acc">
+          <button class="acc__btn" type="button" aria-expanded="false" data-i18n="product.acc3">
+            Shipping &amp; returns <i aria-hidden="true"></i>
+          </button>
+          <div class="acc__panel">
+            <div data-i18n="product.acc3.body">
+              Complimentary worldwide shipping on orders over $150. Returns accepted within
+              30 days, unworn, in the original box.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ── Related ──────────────────────────────────────────── -->
+  <section class="related" aria-labelledby="relatedTitle">
+    <div class="related__head">
+      <h2 id="relatedTitle" data-i18n="product.related">Carried in the same direction</h2>
+      <a href="collections.html" data-i18n="common.allPieces">All pieces</a>
+    </div>
+    <div class="related__grid" id="relatedGrid"></div>
+  </section>
+
+</main>
+
+<!-- ── Footer ─────────────────────────────────────────────── -->
+<footer class="footer">
+  <div class="footer__inner">
+
+    <div class="footer__brand">
+            <img src="media/logo/ridmora-logo-dark-transparent.png" alt="RIDMORA" width="1536" height="1024" class="footer__logo">
+      <p class="footer__tag" data-i18n="footer.tag">Carry the mountain, lightly.</p>
+    </div>
+
+    <nav class="footer__nav" aria-label="Footer">
+      <div>
+        <p class="footer__head" data-i18n="footer.shop">Shop</p>
+        <a href="collections.html" data-i18n="common.allPieces">All pieces</a>
+        <a href="collections.html?element=earth">Earth · पृथ्वी</a>
+        <a href="collections.html?element=water">Water · जल</a>
+        <a href="collections.html?element=fire">Fire · अग्नि</a>
+        <a href="collections.html?element=wind">Wind · वायु</a>
+        <a href="collections.html?element=space">Space · आकाश</a>
+      </div>
+      <div>
+        <p class="footer__head" data-i18n="footer.house">House</p>
+        <a href="story.html" data-i18n="nav.story">Story</a>
+        <a href="about.html" data-i18n="nav.about">About</a>
+        <a href="about.html#materials" data-i18n="footer.materials">Materials</a>
+        <a href="about.html#contact" data-i18n="footer.contact">Contact</a>
+      </div>
+      <div>
+        <p class="footer__head" data-i18n="footer.care">Care</p>
+        <a href="about.html#shipping" data-i18n="footer.shipping">Shipping</a>
+        <a href="about.html#returns" data-i18n="footer.returns">Returns</a>
+        <a href="about.html#privacy" data-i18n="footer.privacy">Privacy</a>
+        <a href="about.html#terms" data-i18n="footer.terms">Terms</a>
+      </div>
+    </nav>
+
+    <div class="footer__letter">
+      <p class="footer__head" data-i18n="footer.letters">Letters from the mountain</p>
+      <p class="footer__note" data-i18n="footer.note">Occasional notes. No noise.</p>
+      <form class="letter-form" id="letterForm" novalidate>
+        <label class="sr-only" for="letterEmail" data-i18n="footer.emailLabel">Email address</label>
+        <input id="letterEmail" type="email" name="email" placeholder="Email address" autocomplete="email"
+               data-i18n-attr="placeholder:footer.emailPlaceholder" required>
+        <button type="submit" aria-label="Subscribe" data-i18n-attr="aria-label:footer.subscribe" data-i18n="footer.join">Join</button>
+      </form>
+      <p class="letter-form__msg" id="letterMsg" role="status" aria-live="polite"></p>
+    </div>
+
+  </div>
+
+  <div class="footer__base">
+    <span>© 2026 RIDMORA</span>
+    <span class="footer__five" data-i18n="footer.five">Earth · Water · Fire · Wind · Space</span>
+    <span data-i18n="footer.altitude">Kangchenjunga, 8,586 m</span>
+  </div>
+</footer>
+
+<!-- ── Mobile nav ─────────────────────────────────────────── -->
+<div class="mobile-nav" id="mobileNav" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Menu">
+  <nav class="mobile-nav__list">
+    <a href="collections.html" data-i18n="nav.shop">Shop</a>
+    <a href="story.html" data-i18n="nav.story">Story</a>
+    <a href="about.html" data-i18n="nav.about">About</a>
+  </nav>
+
+  <div class="lang-switch lang-switch--mobile" role="group" aria-label="Language" data-i18n-attr="aria-label:lang.label">
+    <button type="button" data-lang="en" aria-pressed="true">EN</button>
+    <span class="lang-switch__sep" aria-hidden="true">/</span>
+    <button type="button" data-lang="zh" aria-pressed="false">中文</button>
+  </div>
+
+  <p class="mobile-nav__foot">Kangchenjunga, 8,586 m</p>
+</div>
+
+<!-- ── Cart drawer ────────────────────────────────────────── -->
+<div class="scrim" id="scrim" hidden></div>
+
+<aside class="drawer" id="cartDrawer" aria-hidden="true" aria-label="Cart" role="dialog" aria-modal="true">
+  <div class="drawer__head">
+    <p class="drawer__title" data-i18n="cart.title">Cart</p>
+    <button class="icon-btn drawer__close" id="cartClose" type="button" aria-label="Close cart"
+      data-i18n-attr="aria-label:cart.close">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none"
+        stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <div class="drawer__body" id="drawerBody">
+    <p class="drawer__empty" data-i18n="cart.empty">Your cart is empty.</p>
+    <p class="drawer__empty-note" data-i18n="cart.emptyNote">Objects for the walk will appear here.</p>
+  </div>
+  <div class="drawer__foot">
+    <a class="btn btn--solid" href="collections.html" data-close-cart><span data-i18n="cart.continue">Continue shopping</span></a>
+  </div>
+</aside>
+
+<!-- ── Notice ─────────────────────────────────────────────── -->
+<div class="notice" id="notice">
+  <p data-i18n="notice.shipping">Complimentary worldwide shipping on orders over $150.</p>
+  <button type="button" class="notice__close" id="noticeClose" aria-label="Dismiss notice"
+    data-i18n-attr="aria-label:notice.dismiss">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none"
+      stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
+  </button>
+</div>
+
+<!-- ── Scripts ────────────────────────────────────────────── -->
+<script src="assets/vendor/gsap.min.js" defer></script>
+<script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="assets/vendor/lenis.min.js" defer></script>
+<script src="assets/js/data.js" defer></script>
+<script src="assets/js/i18n.js" defer></script>
+<script src="assets/js/site.js" defer></script>
+<script src="assets/js/product.js" defer></script>
+
+</body>
+</html>

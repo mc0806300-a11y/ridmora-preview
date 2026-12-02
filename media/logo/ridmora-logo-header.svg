@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 90" role="img" aria-label="RIDMORA">
+  <g fill="#C9A96A">
+    <path d="M58 10 L61 26 L70 18 L61 30 L78 34 L61 38 L70 50 L61 42 L58 58 L55 42 L46 50 L55 38 L38 34 L55 30 L46 18 L55 26 Z"/>
+  </g>
+  <g>
+    <path d="M6 78 L28 54 L40 64 L58 34 L76 64 L86 56 L98 78 Z" fill="#EDE8DF"/>
+    <path d="M58 34 L76 64 L86 56 L98 78 L58 78 Z" fill="#CFC8BB"/>
+    <path d="M58 34 L66 46 L58 50 Z" fill="#FFFFFF"/>
+  </g>
+  <text x="118" y="62" font-family="Cormorant Garamond, 'EB Garamond', Georgia, serif" font-size="38" letter-spacing="4" fill="#EDE8DF">RIDMORA</text>
+</svg>
